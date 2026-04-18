@@ -1,0 +1,26 @@
+[
+  {
+    "email": "usuario.valido@teste.com",
+    "senha": "Senha@123"
+  },
+  {
+    "email": "usuario.valido@teste.com",
+    "senha": "senhaErrada"
+  },
+  {
+    "email": "naoexiste@teste.com",
+    "senha": "Senha@123"
+  },
+  {
+    "email": "emailsemarroba",
+    "senha": "Senha@123"
+  },
+  {
+    "email": "",
+    "senha": ""
+  },
+  {
+    "email": "usuario@teste.com",
+    "senha": "123"
+  }
+]
