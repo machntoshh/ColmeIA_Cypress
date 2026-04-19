@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="7.923" tests="7" failures="3" skipped="1">
+  <testsuite name="Root Suite" timestamp="2026-04-19T13:32:28" tests="0" file="cypress\e2e\testHome.cy.js" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="Teste dos componentes da homepage do app Colmeia (QA teste prático)" timestamp="2026-04-19T13:32:28" tests="7" time="7.918" failures="3">
+    <testcase name="Teste dos componentes da homepage do app Colmeia (QA teste prático) Testar botão &quot;Candidato&quot;" time="0.000" classname="Testar botão &quot;Candidato&quot;">
+      <failure message="Falhas encontradas:
+- Erro: Nenhum dropdown apareceu após clicar em &quot;Candidato&quot;" type="Error"><![CDATA[Error: Falhas encontradas:
+- Erro: Nenhum dropdown apareceu após clicar em "Candidato"
+    at Context.eval (webpack:///./cypress/e2e/testHome.cy.js:31:14)
+    at getRet (https://teste-colmeia-qa.colmeia-corp.com/__cypress/runner/cypress_runner.js:122799:20)
+    at tryCatcher (https://teste-colmeia-qa.colmeia-corp.com/__cypress/runner/cypress_runner.js:1777:23)
+    at Promise.attempt.Promise.try (https://teste-colmeia-qa.colmeia-corp.com/__cypress/runner/cypress_runner.js:4285:29)
+    at Context.thenFn (https://teste-colmeia-qa.colmeia-corp.com/__cypress/runner/cypress_runner.js:122810:66)
+    at Context.then (https://teste-colmeia-qa.colmeia-corp.com/__cypress/runner/cypress_runner.js:123061:21)
+    at wrapped (https://teste-colmeia-qa.colmeia-corp.com/__cypress/runner/cypress_runner.js:146320:19)
+    at <unknown> (https://teste-colmeia-qa.colmeia-corp.com/__cypress/runner/cypress_runner.js:152318:15)
+    at tryCatcher (https://teste-colmeia-qa.colmeia-corp.com/__cypress/runner/cypress_runner.js:1777:23)]]></failure>
+    </testcase>
+    <testcase name="Teste dos componentes da homepage do app Colmeia (QA teste prático) Teste Menu de campanhas" time="0.000" classname="Teste Menu de campanhas">
+      <failure message="Falhas encontradas:
+- Erro: Menu de Campanha não fechou após segundo clique no botão" type="Error"><![CDATA[Error: Falhas encontradas:
+- Erro: Menu de Campanha não fechou após segundo clique no botão
+    at Context.eval (webpack:///./cypress/e2e/testHome.cy.js:71:18)
+    at getRet (https://teste-colmeia-qa.colmeia-corp.com/__cypress/runner/cypress_runner.js:122799:20)
+    at tryCatcher (https://teste-colmeia-qa.colmeia-corp.com/__cypress/runner/cypress_runner.js:1777:23)
+    at Promise.attempt.Promise.try (https://teste-colmeia-qa.colmeia-corp.com/__cypress/runner/cypress_runner.js:4285:29)
+    at Context.thenFn (https://teste-colmeia-qa.colmeia-corp.com/__cypress/runner/cypress_runner.js:122810:66)
+    at Context.then (https://teste-colmeia-qa.colmeia-corp.com/__cypress/runner/cypress_runner.js:123061:21)
+    at wrapped (https://teste-colmeia-qa.colmeia-corp.com/__cypress/runner/cypress_runner.js:146320:19)
+    at <unknown> (https://teste-colmeia-qa.colmeia-corp.com/__cypress/runner/cypress_runner.js:152318:15)
+    at tryCatcher (https://teste-colmeia-qa.colmeia-corp.com/__cypress/runner/cypress_runner.js:1777:23)]]></failure>
+    </testcase>
+    <testcase name="Teste dos componentes da homepage do app Colmeia (QA teste prático) Testar botão &quot;Banco de dados&quot;" time="0.265" classname="Testar botão &quot;Banco de dados&quot;">
+    </testcase>
+    <testcase name="Teste dos componentes da homepage do app Colmeia (QA teste prático) Testar colocar itens no banco de dados" time="1.364" classname="Testar colocar itens no banco de dados">
+    </testcase>
+    <testcase name="Teste dos componentes da homepage do app Colmeia (QA teste prático) Testar colocar itens no banco de dados e apagar" time="1.538" classname="Testar colocar itens no banco de dados e apagar">
+    </testcase>
+    <testcase name="Teste dos componentes da homepage do app Colmeia (QA teste prático) Testar colocar itens no banco de dados e arquivar" time="0.000" classname="Testar colocar itens no banco de dados e arquivar">
+      <failure message="Falhas encontradas:
+- Erro: &quot;arquivo&quot; não foi encontrado dentro do arquivo
+- Erro: &quot;Arquivar&quot; não foi encontrado dentro do arquivo
+- Erro: &quot;archive&quot; não foi encontrado dentro do arquivo" type="Error"><![CDATA[Error: Falhas encontradas:
+- Erro: "arquivo" não foi encontrado dentro do arquivo
+- Erro: "Arquivar" não foi encontrado dentro do arquivo
+- Erro: "archive" não foi encontrado dentro do arquivo
+    at Context.eval (webpack:///./cypress/e2e/testHome.cy.js:162:22)
+    at getRet (https://teste-colmeia-qa.colmeia-corp.com/__cypress/runner/cypress_runner.js:122799:20)
+    at tryCatcher (https://teste-colmeia-qa.colmeia-corp.com/__cypress/runner/cypress_runner.js:1777:23)
+    at Promise.attempt.Promise.try (https://teste-colmeia-qa.colmeia-corp.com/__cypress/runner/cypress_runner.js:4285:29)
+    at Context.thenFn (https://teste-colmeia-qa.colmeia-corp.com/__cypress/runner/cypress_runner.js:122810:66)
+    at Context.then (https://teste-colmeia-qa.colmeia-corp.com/__cypress/runner/cypress_runner.js:123061:21)
+    at wrapped (https://teste-colmeia-qa.colmeia-corp.com/__cypress/runner/cypress_runner.js:146320:19)
+    at <unknown> (https://teste-colmeia-qa.colmeia-corp.com/__cypress/runner/cypress_runner.js:152318:15)
+    at tryCatcher (https://teste-colmeia-qa.colmeia-corp.com/__cypress/runner/cypress_runner.js:1777:23)]]></failure>
+    </testcase>
+  </testsuite>
+</testsuites>

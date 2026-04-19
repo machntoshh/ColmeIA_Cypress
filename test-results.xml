@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="9.822" tests="8" failures="0" skipped="1">
+  <testsuite name="Root Suite" timestamp="2026-04-19T13:24:22" tests="0" file="cypress\e2e\testeLogin.cy.js" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="Teste de Login aplicação Colmeia (QA teste prático)" timestamp="2026-04-19T13:24:22" tests="8" time="9.821" failures="1">
+    <testcase name="Teste de Login aplicação Colmeia (QA teste prático) Exibir formulário de login corretamente" time="0.625" classname="Exibir formulário de login corretamente">
+    </testcase>
+    <testcase name="Teste de Login aplicação Colmeia (QA teste prático) Testar mensagem de campo obrigatório" time="0.314" classname="Testar mensagem de campo obrigatório">
+    </testcase>
+    <testcase name="Teste de Login aplicação Colmeia (QA teste prático) Checar se o campo e-mail recebe outra formatação" time="0.937" classname="Checar se o campo e-mail recebe outra formatação">
+    </testcase>
+    <testcase name="Teste de Login aplicação Colmeia (QA teste prático) Errar email e senha" time="0.749" classname="Errar email e senha">
+    </testcase>
+    <testcase name="Teste de Login aplicação Colmeia (QA teste prático) Testar vários emails e senhas" time="4.101" classname="Testar vários emails e senhas">
+    </testcase>
+    <testcase name="Teste de Login aplicação Colmeia (QA teste prático) Login com usando credenciais corretas deve exibir mensagem correta no popup" time="0.000" classname="Login com usando credenciais corretas deve exibir mensagem correta no popup">
+      <failure message="Soft assertions falharam:
+- Mensagem do popup incorreta.
+ Esperado: &quot;Login realizado&quot;
+ Recebido: &quot;Seu login está incorreto, quer continuar?&quot;" type="Error"><![CDATA[Error: Soft assertions falharam:
+- Mensagem do popup incorreta.
+ Esperado: "Login realizado"
+ Recebido: "Seu login está incorreto, quer continuar?"
+    at Context.eval (webpack:///./cypress/e2e/testeLogin.cy.js:92:12)
+    at getRet (https://teste-colmeia-qa.colmeia-corp.com/__cypress/runner/cypress_runner.js:122799:20)
+    at tryCatcher (https://teste-colmeia-qa.colmeia-corp.com/__cypress/runner/cypress_runner.js:1777:23)
+    at Promise.attempt.Promise.try (https://teste-colmeia-qa.colmeia-corp.com/__cypress/runner/cypress_runner.js:4285:29)
+    at Context.thenFn (https://teste-colmeia-qa.colmeia-corp.com/__cypress/runner/cypress_runner.js:122810:66)
+    at Context.then (https://teste-colmeia-qa.colmeia-corp.com/__cypress/runner/cypress_runner.js:123061:21)
+    at wrapped (https://teste-colmeia-qa.colmeia-corp.com/__cypress/runner/cypress_runner.js:146320:19)
+    at <unknown> (https://teste-colmeia-qa.colmeia-corp.com/__cypress/runner/cypress_runner.js:152318:15)
+    at tryCatcher (https://teste-colmeia-qa.colmeia-corp.com/__cypress/runner/cypress_runner.js:1777:23)]]></failure>
+    </testcase>
+    <testcase name="Teste de Login aplicação Colmeia (QA teste prático) Testar credenciais corretas" time="0.673" classname="Testar credenciais corretas">
+    </testcase>
+  </testsuite>
+</testsuites>

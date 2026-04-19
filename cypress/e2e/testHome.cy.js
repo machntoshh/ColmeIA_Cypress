@@ -46,7 +46,7 @@ describe('Teste dos componentes da homepage do app Colmeia (QA teste prático)',
         cy.get('body').then(($body) => {
             const menuAberto = $body.find('a[href*="campanha"], [class*="sidebar"], [class*="submenu"], [class*="panel"]').filter(':visible');
             if (menuAberto.length === 0) {
-            erros.push('BUG: Menu não abriu no primeiro clique');
+            erros.push('Erro: Menu não abriu no primeiro clique');
             }
         });
 
@@ -59,7 +59,7 @@ describe('Teste dos componentes da homepage do app Colmeia (QA teste prático)',
             ).filter(':visible');
 
             if (sublinks.length > 0) {
-            erros.push('BUG: Menu de Campanha não fechou após segundo clique no botão');
+            erros.push('Erro: Menu de Campanha não fechou após segundo clique no botão');
             } else {
             cy.log('Menu fechou corretamente');
             }
