@@ -1,6 +1,6 @@
 # ColmeIA Teste site usando Cypress
 
-Um Teste criado pela equipe da ColmeIA para ver as habilidades de um QA, utilizando então um site próprio para a criação de uma automação, para apontar possiveis erros no site. 
+Um Teste criado pela equipe da ColmeIA para ver as habilidades de um QA, utilizando então um site próprio para a criação de uma automação para apontar possiveis erros no site, reportando então para ajuste. 
 
 ## Objetivo
 
