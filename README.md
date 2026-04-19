@@ -83,6 +83,6 @@ Explorar o sistema, identificar comportamentos inesperados e registrar os proble
 - **Resultado observado:** O item não aparece em arquivados, após clicar para arquivar ele some em ambas listas
 - **Severidade:** Crítico
 
-## Não Implementados (Para saber mais, /relatorios)
+## Não Implementados (Para saber mais, /reports)
 1. Botão de "Esqueceu sua senha" na tela de login
 2. "Colmeia forms" no dashboard após o clique em campanhas
